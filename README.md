@@ -1,11 +1,11 @@
-# Qwen MLOps Project
+# MLOps Project
 
-This repository contains the MLOps project related to Qwen, following best practices for machine learning operations as outlined in the MLOps preparation guide.
+This repository contains the MLOps project, following best practices for machine learning operations as outlined in the MLOps preparation guide.
 
 ## Project Structure
 
 ```
-qwen-mlops-project/
+mlops-project/
 ├── data/
 │   ├── raw/
 │   ├── processed/

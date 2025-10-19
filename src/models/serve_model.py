@@ -1,5 +1,5 @@
 """
-Model serving script for the Qwen MLOps project
+Model serving script for the MLOps project
 """
 from flask import Flask, request, jsonify
 import pandas as pd

@@ -1,5 +1,5 @@
 """
-Training script for the Qwen MLOps project
+Training script for the MLOps project
 """
 import os
 import logging
@@ -51,7 +51,7 @@ def main():
     )
     
     # Initialize MLflow
-    mlflow.set_experiment("qwen-mlops-project")
+    mlflow.set_experiment("mlops-project")
     
     with mlflow.start_run():
         # Train model

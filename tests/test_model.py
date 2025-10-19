@@ -1,5 +1,5 @@
 """
-Tests for the Qwen MLOps project
+Tests for the MLOps project
 """
 import pytest
 import pandas as pd

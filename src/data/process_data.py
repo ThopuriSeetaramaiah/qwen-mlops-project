@@ -1,5 +1,5 @@
 """
-Data processing script for the Qwen MLOps project
+Data processing script for the MLOps project
 """
 import os
 import logging

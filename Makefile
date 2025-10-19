@@ -1,4 +1,4 @@
-# Makefile for Qwen MLOps Project
+# Makefile for MLOps Project
 
 # Variables
 PYTHON = python3
@@ -48,11 +48,11 @@ mlflow:
 
 # Build Docker image
 docker-build:
-	docker build -t qwen-mlops-project .
+	docker build -t mlops-project .
 
 # Run Docker container
 docker-run:
-	docker run -p 5000:5000 qwen-mlops-project
+	docker run -p 5000:5000 mlops-project
 
 # Clean temporary files
 clean:

@@ -1,4 +1,4 @@
-# Configuration for Qwen MLOps Project
+# Configuration for MLOps Project
 
 # Data paths
 DATA_DIR = "data"
@@ -11,7 +11,7 @@ MODELS_DIR = "models"
 
 # Experiment tracking
 MLFLOW_TRACKING_URI = "mlruns"
-EXPERIMENT_NAME = "qwen-mlops-project"
+EXPERIMENT_NAME = "mlops-project"
 
 # Model parameters
 RANDOM_STATE = 42
